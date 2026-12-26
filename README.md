@@ -13,7 +13,6 @@ I enjoy bridging the gap between clean frontend UIs and heavy-lifting backend ar
 **Languages**
 - C++
 - JavaScript
-- Python
 
 **Frontend**
 - React.js
